@@ -2,8 +2,8 @@
 #define SBOX_H_
 #if COMPONENT_CIPHER_SBOX
 
-#include "../uCosmos/uCosmos.h"
-#include "../_config/sbox_config.h"
+#include "_config/sbox_config.h"
+#include "uCosmos/uCosmos.h"
 
 #if SBOX_CONFIG_VERSION < 261217
 	#error "The version of the configuration file stored in the repository is not supported. Please copy `cipher_sbox/template/sbox_config.h` to your `_config` folder"
