@@ -1,6 +1,6 @@
 #include "_config/_config.h"
 #if COMPONENT_CIPHER_SBOX
-#include "sbox_demo.h"
+#include "sbox.h"
 #include "uCosmos/uCosmos.h"
 #if SBOX_USE_DEMO_COMMANDS
 
