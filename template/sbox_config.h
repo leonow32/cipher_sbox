@@ -1,7 +1,7 @@
 #ifndef SBOX_CONFIG_H_
 #define SBOX_CONFIG_H_
 #include "_config/_config.h"
-#include <inttypes.h>
+#include <stdint.h>
 
 #define SBOX_CONFIG_VERSION				261217
 
