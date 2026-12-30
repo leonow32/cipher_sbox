@@ -19,7 +19,7 @@ void encrypt_cmd(int argc, char * argv[]) {
 	uint8_t plaintext[128];
 	uint8_t ciphertext[128];
 	size_t length;
-	if(parse_hex_string(argv[1], plaintext, &length, sizeof(plaintext))) return;
+	if(parse_hex_string(argv[1], plaintext, sizeof(plaintext), &length)) return;
 
 	ExecutionTimer timer = ExecutionTimer();
 	encrypt(ciphertext, plaintext, length);
@@ -34,7 +34,7 @@ void decrypt_cmd(int argc, char * argv[]) {
 	uint8_t plaintext[128];
 	uint8_t ciphertext[128]  = {0};
 	size_t length = 0;
-	if(parse_hex_string(argv[1], ciphertext, &length, sizeof(ciphertext))) return;
+	if(parse_hex_string(argv[1], ciphertext, sizeof(ciphertext), &length)) return;
 
 	ExecutionTimer timer = ExecutionTimer();
 	decrypt(plaintext, ciphertext, length);
