@@ -25,7 +25,7 @@ void encrypt_cmd(int argc, char * argv[]) {
 	encrypt(ciphertext, plaintext, length);
 	timer.end();
 	
-	printf("ciphertext[%u]: ", length);
+	printf("ciphertext[%zu]: ", length);
 	print_hexstr(ciphertext, length, true);
 	timer.print();
 }
@@ -40,7 +40,7 @@ void decrypt_cmd(int argc, char * argv[]) {
 	decrypt(plaintext, ciphertext, length);
 	timer.end();
 
-	printf("plaintext[%u]: ", length);
+	printf("plaintext[%zu]: ", length);
 	print_hexstr(plaintext, length, true);
 	timer.print();
 }
